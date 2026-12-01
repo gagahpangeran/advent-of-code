@@ -67,6 +67,40 @@ python sol.py < sample.in
 python sol.py < input.in
 ```
 
+### Rust solution
+
+Assume you already install [rustc][rustc] in your system.
+
+```sh
+rustc <solutionfile> -o <fileoutput>
+```
+
+Then run the `fileoutput` with `sample.in` or `input.in` as file input.
+
+```sh
+./fileoutput < <fileinput>
+```
+
+*Example to compile and run solution of [2026 day 1][2026day1]:*
+
+**Compile**
+
+```sh
+rustc sol.rs -o sol
+```
+
+**Run the sample input**
+
+```sh
+./sol < sample.in
+```
+
+**Run the real problem input**
+
+```sh
+./sol < input.in
+```
+
 ### Script
 
 Currently there is one script to generate solution template. You should run the
@@ -136,3 +170,5 @@ Solution in this repo may not be the best or readable.
 [day1]: ./2022/01/sol.cpp
 [python]: https://www.python.org
 [day4]: ./2022/04/sol.py
+[rustc]: https://rust-lang.org/tools/install
+[2026day1]: ./2026/01/sol.rs
