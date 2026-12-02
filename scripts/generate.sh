@@ -27,5 +27,6 @@ touch "$gen_dir/sample.in"
 touch "$gen_dir/input.in"
 cp "$root_dir/templates/sol.cpp" "$gen_dir"
 cp "$root_dir/templates/sol.py" "$gen_dir"
+cp "$root_dir/templates/sol.rs" "$gen_dir"
 
 echo "$gen_dir is created!"
